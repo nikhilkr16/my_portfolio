@@ -11,6 +11,8 @@ export default function Home() {
     { icon: FaGithub, link: personalInfo.social.github, label: 'GitHub' },
     { icon: FaInstagram, link: personalInfo.social.instagram, label: 'Instagram' },
     { icon: SiGooglecloud, link: personalInfo.social.googleDev, label: 'Google Dev' },
+    { icon: FaYoutube, link: personalInfo.social.youtube, label: 'YouTube Channel' }
+    
   ]
 
   // Extract roles from title for typing animation
