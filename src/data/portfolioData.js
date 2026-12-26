@@ -10,7 +10,10 @@ export const personalInfo = {
     github: "https://github.com/nikhilkr16",
     instagram: "https://www.instagram.com/nik.somewheree/",
     googleDev: "https://g.dev/nikhilkr",
-    youtube:"https://www.youtube.com/@Nik.somewheree"
+    youtube:"https://www.youtube.com/@Nik.somewheree",
+    beacons: "https://beacons.ai/niksomewheree",
+  mediaKit: "https://beacons.ai/niksomewheree/mediakit"
+
   }
 }
 
