@@ -8,7 +8,7 @@ export const personalInfo = {
   social: {
     linkedin: "https://www.linkedin.com/in/nikhilkr16",
     github: "https://github.com/nikhilkr16",
-    instagram: "https://www.instagram.com/nikhil_kr16/",
+    instagram: "https://www.instagram.com/nik.somewheree/",
     googleDev: "https://g.dev/nikhilkr"
   }
 }
