@@ -4,6 +4,7 @@ import { FaLinkedin, FaGithub, FaInstagram ,FaYoutube} from 'react-icons/fa'
 import { SiGooglecloud } from 'react-icons/si'
 import { personalInfo } from '../data/portfolioData'
 import TypeWriter from '../components/TypeWriter'
+import { FaLink } from 'react-icons/fa'
 
 export default function Home() {
   const socialIcons = [
@@ -11,7 +12,8 @@ export default function Home() {
     { icon: FaGithub, link: personalInfo.social.github, label: 'GitHub' },
     { icon: FaInstagram, link: personalInfo.social.instagram, label: 'Instagram' },
     { icon: SiGooglecloud, link: personalInfo.social.googleDev, label: 'Google Dev' },
-    { icon: FaYoutube, link: personalInfo.social.youtube, label: 'YouTube Channel' }    
+    { icon: FaYoutube, link: personalInfo.social.youtube, label: 'YouTube Channel' }   ,
+    { icon: FaLink,link: personalInfo.social.beacons,label: 'All Social Profiles'}
   ]
 
   // Extract roles from title for typing animation
