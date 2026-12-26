@@ -114,10 +114,9 @@ Not day one. But one day.
         >
           Resume
         </a>
-      </motion.div>
 
 
-<a
+        <a
   href={personalInfo.social.mediaKit}
   target="_blank"
   rel="noopener noreferrer"
@@ -125,6 +124,10 @@ Not day one. But one day.
 >
   Brand Collaborations
 </a>
+      </motion.div>
+
+
+
 
 
 
