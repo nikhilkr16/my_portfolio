@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
-import { FaLinkedin, FaGithub, FaInstagram } from 'react-icons/fa'
+import { FaLinkedin, FaGithub, FaInstagram ,FaYoutube} from 'react-icons/fa'
 import { SiGooglecloud } from 'react-icons/si'
 import { personalInfo } from '../data/portfolioData'
 import TypeWriter from '../components/TypeWriter'
