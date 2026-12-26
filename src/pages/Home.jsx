@@ -116,15 +116,16 @@ Not day one. But one day.
         </a>
       </motion.div>
 
-      
+
 <a
   href={personalInfo.social.mediaKit}
   target="_blank"
   rel="noopener noreferrer"
-  className="btn-primary text-sm sm:text-base px-6 sm:px-8 py-2 sm:py-3"
+  className="btn-primary inline-flex w-fit items-center justify-center text-sm sm:text-base px-6 sm:px-8 py-2 sm:py-3"
 >
   Brand Collaborations
 </a>
+
 
 
       {/* Animated typing effect subtitle (optional enhancement) */}
